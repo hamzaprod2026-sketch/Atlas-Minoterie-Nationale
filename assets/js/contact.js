@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const f=document.getElementById('contact-form');if(f)f.addEventListener('submit',e=>{e.preventDefault();const out=f.querySelector('.form-result');out.textContent=translations[localStorage.getItem('atlas-lang')||'fr'].formDemo+' (Formulaire validé localement.)';f.reset();});});
